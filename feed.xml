@@ -11,6 +11,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>多签入门 03｜数字资产托管安全：MPC 与多重签名之比（Fireblocks）</title>
+      <description>多签阅读路线·基础篇。同一场争论中 MPC 一方的观点：机构客户从托管厂商那里听到的说法。
+
+原文：https://www.fireblocks.com/blog/mpc-vs-multi-sig</description>
+      <guid isPermaLink="false">678cccc6-b41b-4e75-abad-fcdb62bde81b</guid>
+      <pubDate>Sun, 27 Dec 2026 08:45:05 -0000</pubDate>
+      <enclosure url="https://gandalftheblue.github.io/podcast/audio/20261227-164505-405888.mp3" length="4352688" type="audio/mpeg"/>
+      <itunes:duration>00:12:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>多签入门 02｜MPC 钱包和多签钱包，到底有什么区别（Safe）</title>
       <description>多签阅读路线·基础篇。多签与 MPC 之争中多签一方的观点，来自 Safe 官方博客。建议和下一集对照着听。
 
