@@ -38,5 +38,15 @@
     "bytes": 4352688,
     "duration": 725,
     "pub_ts": 1798361105
+  },
+  {
+    "guid": "e7b334c8-f86b-443b-9f17-6cf15b26975c",
+    "title": "多签入门 04｜门限签名（Bitcoin Optech）",
+    "description": "多签阅读路线·基础篇。门限签名和链上多签有什么不同，MPC 钱包正是建立在门限签名之上。",
+    "source_url": "https://bitcoinops.org/en/topics/threshold-signature/",
+    "file": "20261227-164529-e0b13f.mp3",
+    "bytes": 1461024,
+    "duration": 243,
+    "pub_ts": 1798361129
   }
 ]
