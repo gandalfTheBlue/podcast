@@ -11,6 +11,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>多签入门 05｜账户抽象（以太坊官网）</title>
+      <description>多签阅读路线·基础篇。以太坊官网对智能合约账户的标准解释，以及跨链通用的相关术语。
+
+原文：https://ethereum.org/roadmap/account-abstraction/</description>
+      <guid isPermaLink="false">ddb233e0-df87-4439-a2d8-353cacab4f80</guid>
+      <pubDate>Sun, 27 Dec 2026 08:45:41 -0000</pubDate>
+      <enclosure url="https://gandalftheblue.github.io/podcast/audio/20261227-164541-6fc07c.mp3" length="2483280" type="audio/mpeg"/>
+      <itunes:duration>00:06:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>多签入门 04｜门限签名（Bitcoin Optech）</title>
       <description>多签阅读路线·基础篇。门限签名和链上多签有什么不同，MPC 钱包正是建立在门限签名之上。
 
