@@ -9,14 +9,15 @@
     <description>The web, read aloud in Chinese. A private feed of articles from my open tabs, translated and narrated.</description>
     <itunes:author>article-podcast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:block>Yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology"/>
     <item>
       <title>多签入门 07｜安全多签最佳实践（SEAL）</title>
       <description>多签阅读路线·基础篇。运营财库多签最完整的中立指南，读起来就像一份需求清单。
 
 原文：https://frameworks.securityalliance.org/wallet-security/secure-multisig-best-practices</description>
       <guid isPermaLink="false">67813138-77c3-451a-a3ec-3c2cabff5ffb</guid>
-      <pubDate>Sun, 27 Dec 2026 08:46:49 -0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 08:46:49 GMT</pubDate>
       <enclosure url="https://gandalftheblue.github.io/podcast/audio/20261227-164649-6417ea.mp3" length="5848560" type="audio/mpeg"/>
       <itunes:duration>00:16:14</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -27,7 +28,7 @@
 
 原文：https://vitalik.eth.limo/general/2021/01/11/recovery.html</description>
       <guid isPermaLink="false">1b4c576b-bbb4-4429-9f7a-43edddcc4789</guid>
-      <pubDate>Sun, 27 Dec 2026 08:45:56 -0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 08:45:56 GMT</pubDate>
       <enclosure url="https://gandalftheblue.github.io/podcast/audio/20261227-164556-3c158b.mp3" length="8604576" type="audio/mpeg"/>
       <itunes:duration>00:23:54</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -38,7 +39,7 @@
 
 原文：https://ethereum.org/roadmap/account-abstraction/</description>
       <guid isPermaLink="false">ddb233e0-df87-4439-a2d8-353cacab4f80</guid>
-      <pubDate>Sun, 27 Dec 2026 08:45:41 -0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 08:45:41 GMT</pubDate>
       <enclosure url="https://gandalftheblue.github.io/podcast/audio/20261227-164541-6fc07c.mp3" length="2483280" type="audio/mpeg"/>
       <itunes:duration>00:06:53</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -49,7 +50,7 @@
 
 原文：https://bitcoinops.org/en/topics/threshold-signature/</description>
       <guid isPermaLink="false">e7b334c8-f86b-443b-9f17-6cf15b26975c</guid>
-      <pubDate>Sun, 27 Dec 2026 08:45:29 -0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 08:45:29 GMT</pubDate>
       <enclosure url="https://gandalftheblue.github.io/podcast/audio/20261227-164529-e0b13f.mp3" length="1461024" type="audio/mpeg"/>
       <itunes:duration>00:04:03</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -60,7 +61,7 @@
 
 原文：https://www.fireblocks.com/blog/mpc-vs-multi-sig</description>
       <guid isPermaLink="false">678cccc6-b41b-4e75-abad-fcdb62bde81b</guid>
-      <pubDate>Sun, 27 Dec 2026 08:45:05 -0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 08:45:05 GMT</pubDate>
       <enclosure url="https://gandalftheblue.github.io/podcast/audio/20261227-164505-405888.mp3" length="4352688" type="audio/mpeg"/>
       <itunes:duration>00:12:05</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -71,7 +72,7 @@
 
 原文：https://safe.global/blog/mpc-wallet-vs-multisig-what-s-the-difference-</description>
       <guid isPermaLink="false">6506db18-434a-482d-87ca-de7dbbbd7338</guid>
-      <pubDate>Sun, 27 Dec 2026 08:44:37 -0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 08:44:37 GMT</pubDate>
       <enclosure url="https://gandalftheblue.github.io/podcast/audio/20261227-164437-114bab.mp3" length="4890960" type="audio/mpeg"/>
       <itunes:duration>00:13:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -82,7 +83,7 @@
 
 原文：https://en.bitcoin.it/wiki/Multi-signature</description>
       <guid isPermaLink="false">bb02deda-95d2-4422-8860-7a0d86db0fca</guid>
-      <pubDate>Sun, 27 Dec 2026 08:44:08 -0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 08:44:08 GMT</pubDate>
       <enclosure url="https://gandalftheblue.github.io/podcast/audio/20261227-164408-ad72a9.mp3" length="5030064" type="audio/mpeg"/>
       <itunes:duration>00:13:58</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
