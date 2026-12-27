@@ -68,5 +68,15 @@
     "bytes": 8604576,
     "duration": 1434,
     "pub_ts": 1798361156
+  },
+  {
+    "guid": "67813138-77c3-451a-a3ec-3c2cabff5ffb",
+    "title": "多签入门 07｜安全多签最佳实践（SEAL）",
+    "description": "多签阅读路线·基础篇。运营财库多签最完整的中立指南，读起来就像一份需求清单。",
+    "source_url": "https://frameworks.securityalliance.org/wallet-security/secure-multisig-best-practices",
+    "file": "20261227-164649-6417ea.mp3",
+    "bytes": 5848560,
+    "duration": 974,
+    "pub_ts": 1798361209
   }
 ]
