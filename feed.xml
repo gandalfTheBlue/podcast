@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>我的文章播客</title>
+    <link>https://gandalftheblue.github.io/podcast/</link>
+    <language>zh-cn</language>
+    <description>我的文章播客：网页文章的中文朗读（私人订阅）</description>
+    <itunes:author>article-podcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+
+  </channel>
+</rss>
