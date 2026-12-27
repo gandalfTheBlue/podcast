@@ -11,6 +11,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>多签入门 02｜MPC 钱包和多签钱包，到底有什么区别（Safe）</title>
+      <description>多签阅读路线·基础篇。多签与 MPC 之争中多签一方的观点，来自 Safe 官方博客。建议和下一集对照着听。
+
+原文：https://safe.global/blog/mpc-wallet-vs-multisig-what-s-the-difference-</description>
+      <guid isPermaLink="false">6506db18-434a-482d-87ca-de7dbbbd7338</guid>
+      <pubDate>Sun, 27 Dec 2026 08:44:37 -0000</pubDate>
+      <enclosure url="https://gandalftheblue.github.io/podcast/audio/20261227-164437-114bab.mp3" length="4890960" type="audio/mpeg"/>
+      <itunes:duration>00:13:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>多签入门 01｜多重签名（比特币维基）</title>
       <description>多签阅读路线·基础篇。比特币维基对多重签名的中立介绍：M选N 是什么，以及它的经典用途。
 

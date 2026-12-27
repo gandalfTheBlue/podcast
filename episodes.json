@@ -18,5 +18,15 @@
     "bytes": 5030064,
     "duration": 838,
     "pub_ts": 1798361048
+  },
+  {
+    "guid": "6506db18-434a-482d-87ca-de7dbbbd7338",
+    "title": "多签入门 02｜MPC 钱包和多签钱包，到底有什么区别（Safe）",
+    "description": "多签阅读路线·基础篇。多签与 MPC 之争中多签一方的观点，来自 Safe 官方博客。建议和下一集对照着听。",
+    "source_url": "https://safe.global/blog/mpc-wallet-vs-multisig-what-s-the-difference-",
+    "file": "20261227-164437-114bab.mp3",
+    "bytes": 4890960,
+    "duration": 815,
+    "pub_ts": 1798361077
   }
 ]
