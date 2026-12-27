@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
-    <title>我的文章播客</title>
-    <itunes:image href="https://gandalftheblue.github.io/podcast/cover.jpg?v=265048"/>
-    <image><url>https://gandalftheblue.github.io/podcast/cover.jpg?v=265048</url><title>我的文章播客</title><link>https://gandalftheblue.github.io/podcast/</link></image>
+    <title>Open Tabs</title>
+    <itunes:image href="https://gandalftheblue.github.io/podcast/cover.jpg?v=288383"/>
+    <image><url>https://gandalftheblue.github.io/podcast/cover.jpg?v=288383</url><title>Open Tabs</title><link>https://gandalftheblue.github.io/podcast/</link></image>
     <link>https://gandalftheblue.github.io/podcast/</link>
     <language>zh-cn</language>
-    <description>我的文章播客：网页文章的中文朗读（私人订阅）</description>
+    <description>The web, read aloud in Chinese. A private feed of articles from my open tabs, translated and narrated.</description>
     <itunes:author>article-podcast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
