@@ -11,6 +11,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>多签入门 06｜为什么我们需要广泛采用社交恢复钱包（Vitalik）</title>
+      <description>多签阅读路线·基础篇。守护人和社交恢复思想的出处，并与多签做了正面比较。
+
+原文：https://vitalik.eth.limo/general/2021/01/11/recovery.html</description>
+      <guid isPermaLink="false">1b4c576b-bbb4-4429-9f7a-43edddcc4789</guid>
+      <pubDate>Sun, 27 Dec 2026 08:45:56 -0000</pubDate>
+      <enclosure url="https://gandalftheblue.github.io/podcast/audio/20261227-164556-3c158b.mp3" length="8604576" type="audio/mpeg"/>
+      <itunes:duration>00:23:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>多签入门 05｜账户抽象（以太坊官网）</title>
       <description>多签阅读路线·基础篇。以太坊官网对智能合约账户的标准解释，以及跨链通用的相关术语。
 

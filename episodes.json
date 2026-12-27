@@ -58,5 +58,15 @@
     "bytes": 2483280,
     "duration": 413,
     "pub_ts": 1798361141
+  },
+  {
+    "guid": "1b4c576b-bbb4-4429-9f7a-43edddcc4789",
+    "title": "多签入门 06｜为什么我们需要广泛采用社交恢复钱包（Vitalik）",
+    "description": "多签阅读路线·基础篇。守护人和社交恢复思想的出处，并与多签做了正面比较。",
+    "source_url": "https://vitalik.eth.limo/general/2021/01/11/recovery.html",
+    "file": "20261227-164556-3c158b.mp3",
+    "bytes": 8604576,
+    "duration": 1434,
+    "pub_ts": 1798361156
   }
 ]
