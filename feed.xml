@@ -8,6 +8,16 @@
     <itunes:author>article-podcast</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>创始人模式（保罗·格雷厄姆）</title>
+      <description>为什么“招优秀的人，然后放手”的传统管理建议会伤害创业公司？保罗·格雷厄姆从布莱恩·切斯基的一场演讲谈起，提出“创始人模式”与“经理人模式”的区别。
 
+原文：https://paulgraham.com/foundermode.html</description>
+      <guid isPermaLink="false">afda3a60-cc60-4542-a697-7128c763111e</guid>
+      <pubDate>Sun, 27 Dec 2026 07:44:07 -0000</pubDate>
+      <enclosure url="https://gandalftheblue.github.io/podcast/audio/20261227-154407-833c71.mp3" length="2925360" type="audio/mpeg"/>
+      <itunes:duration>00:08:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
