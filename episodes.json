@@ -8,5 +8,15 @@
     "bytes": 2925360,
     "duration": 487,
     "pub_ts": 1798357447
+  },
+  {
+    "guid": "bb02deda-95d2-4422-8860-7a0d86db0fca",
+    "title": "多签入门 01｜多重签名（比特币维基）",
+    "description": "多签阅读路线·基础篇。比特币维基对多重签名的中立介绍：M选N 是什么，以及它的经典用途。",
+    "source_url": "https://en.bitcoin.it/wiki/Multi-signature",
+    "file": "20261227-164408-ad72a9.mp3",
+    "bytes": 5030064,
+    "duration": 838,
+    "pub_ts": 1798361048
   }
 ]
